@@ -1,0 +1,17 @@
+Noto Sans SC / Noto Serif SC:
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+https://github.com/google/fonts/tree/main/ofl/notoserifsc
+License: SIL OFL 1.1, see OFL-NotoSansSC.txt and OFL-NotoSerifSC.txt.
+Static weight instances: 400 and 700.
+
+LXGW WenKai:
+https://github.com/lxgw/LxgwWenKai
+License: SIL OFL 1.1, see OFL-LXGWWenKai.txt.
+
+CHILLKAI / ChillKai v2.000:
+https://github.com/Warren2060/Chillkai
+https://github.com/Warren2060/Chillkai/releases/tag/v2.000
+License: SIL OFL 1.1, see OFL-ChillKai.txt.
+User-supplied ChillKai.ttf and ChillKai.woff2 verified against the official release.
+chillkai.ttf.gz contains the original TTF losslessly gzip-compressed for transport.
+The app decompresses it before font parsing; PDF uses actual-glyph font subsets.

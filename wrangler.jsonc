@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "tagmaker",
+  "compatibility_date": "2026-12-02",
+  "assets": { "directory": "./dist" }
+}

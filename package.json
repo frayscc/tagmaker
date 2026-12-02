@@ -1,0 +1,25 @@
+{
+  "name": "tagmaker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/check-assets.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test",
+    "deploy": "npm run build && npx wrangler@4 deploy",
+    "deploy:pages": "npm run build && npx wrangler@4 pages deploy --config wrangler.pages.jsonc"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "fontkit": "^3.0.0",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
